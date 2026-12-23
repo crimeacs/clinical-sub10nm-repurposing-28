@@ -113,7 +113,7 @@ Among the \textbf{12 unapproved shelved/portfolio-halted Phase 2/3 molecules (24
 {\fontsize{6.4pt}{7.45pt}\selectfont
 \setlength{\tabcolsep}{2.2pt}
 \renewcommand{\arraystretch}{1.08}
-\begin{tabularx}{\textwidth}{@{} r >{\raggedright\arraybackslash}p{0.134\textwidth} >{\raggedright\arraybackslash}p{0.078\textwidth} >{\raggedright\arraybackslash}p{0.108\textwidth} >{\raggedright\arraybackslash}p{0.116\textwidth} l r c r >{\raggedright\arraybackslash}X @{}}
+\begin{tabularx}{\textwidth}{@{} r >{\raggedright\arraybackslash}p{0.138\textwidth} >{\raggedright\arraybackslash}p{0.078\textwidth} >{\raggedright\arraybackslash}p{0.106\textwidth} >{\raggedright\arraybackslash}p{0.112\textwidth} l r c r >{\raggedright\arraybackslash}X @{}}
 \toprule
 \textbf{\#} & \textbf{Molecule} & \textbf{Sponsor} & \textbf{Halted NCT ($n$)} & \textbf{Non-Safety Halt} & \textbf{Target} & \textbf{nM (Type)} & \textbf{MoA} & \textbf{Gen} & \textbf{Recommended Repurposing Indication / Partnering Thesis} \\
 \midrule
@@ -184,6 +184,10 @@ def short_halt(s: str) -> str:
         return "Portfolio/business decision"
     if "portfolio prioritization" in s.lower():
         return "Portfolio prioritization"
+    if "objectives have changed" in s.lower():
+        return "Business objectives changed"
+    if "commercial reasons" in s.lower():
+        return "Commercial reasons"
     if "Termininated" in s:
         return "Business reasons"
     return s
